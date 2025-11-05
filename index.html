@@ -23,18 +23,23 @@
   <body>
     <header>
       <nav>
+        <h2>AM</h2>
         <ul>
           <li><a href="#About">About</a></li>
           <li><a href="#Projects">Projects</a></li>
           <li><a href="#Contacts">Contact</a></li>
         </ul>
+        <button id="theme-toggle">
+          <img src="./assets/dark-mode.png" alt="blu" />
+        </button>
       </nav>
     </header>
     <main>
       <section class="hero">
-        <h1 id="intro_text">Hello, I’m Albin Milton</h1>
+        <h1 id="intro_text"></h1>
         <p>
-          I build clean, accessible web interfaces and love learning new things.
+          I build clean(ish), accessible web interfaces and love learning new
+          things.
         </p>
       </section>
     </main>
@@ -90,7 +95,7 @@
         <img src="./assets/solidsnake.jpeg" alt="" />
       </div>
     </section>
-    <section class="contact-section" id="contact">
+    <section class="contact-section" id="Contacts">
       <h2>Contact</h2>
       <form id="myForm">
         <input
@@ -119,8 +124,13 @@
     <footer>
       <p>&copy; 2024 Albin Milton..</p>
       <div class="social-links">
-        <a href="https://github.com/AlbinMilton" target="_blank">GitHub</a>
+        <a href="https://github.com/AlbinMilton" target="_blank"
+          ><img src="./assets/github.png" alt="GitHub"
+        /></a>
       </div>
+      <button id="to-top">
+        <img src="./assets/uparrow.png" alt="Back to top" />
+      </button>
     </footer>
     <script src="./script.js"></script>
   </body>
